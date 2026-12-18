@@ -1,0 +1,9 @@
+schema_version: 1
+package_sequence: 0
+created_at: "2026-12-18T10:50:05Z"
+label: bootstrap
+input_kind: task_list_linear
+tasks_root: doge-pay/docs/tasks/
+linear_paths:
+  - doge-pay/docs/tasks/doge-pay-active-packages/task-doge-pay-boot-t00-profile-ssot/README.md
+activation: active
