@@ -1,9 +1,10 @@
 # doge-pay requirements index
 
 **Profile:** `doge-pay` · focus `doge-pay`  
-**UTC index:** `2026-12-18T11:58:18Z`  
+**UTC index:** `2026-12-18T13:14:18Z`  
 **Inbound kit:** [`../../../docs/inbound for requirements/DOGEstonia-Pay-Development-Kit-v1.0/`](../../../docs/inbound%20for%20requirements/DOGEstonia-Pay-Development-Kit-v1.0/)  
-**Coverage:** [../analysis/2026-12-18-kit-coverage-matrix.md](../analysis/2026-12-18-kit-coverage-matrix.md)  
+**Coverage (semantic):** [../analysis/2026-12-18-kit-coverage-matrix.md](../analysis/2026-12-18-kit-coverage-matrix.md)  
+**Remediation:** [../analysis/2026-12-18-inbound-semantic-fidelity-remediation.md](../analysis/2026-12-18-inbound-semantic-fidelity-remediation.md)  
 **Roadmap SSOT:** [../delivery/roadmap.md](../delivery/roadmap.md)
 
 | ID | Title | REQ doc | Program Soft | File |

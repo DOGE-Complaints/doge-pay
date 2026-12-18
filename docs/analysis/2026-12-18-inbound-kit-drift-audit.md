@@ -18,4 +18,14 @@
 | V11 | Console honesty | **N/A→Tail** | extract not claimed without file |
 | V12 | Nested git | **PASS** | docs under doge-pay/; no commit without OP |
 
-**Overall:** PASS (product docs wave). Tail method prompt/console separate.
+**Overall (2026-12-18T11:58:18Z):** PASS (product docs wave — **structural**). Tail method prompt/console separate.
+
+### Revocation (semantic fidelity)
+
+**UTC:** `2026-12-18T13:14:18Z` · Independent VAL FAIL Semantic Fidelity Gate.
+
+| # | Check | Result | Evidence |
+|---|-------|--------|----------|
+| V5 | Coverage holes | **FAIL → remediated** | Prior PASS used Status=`named` (path existence). Named ≠ Semantically Complete. See remediation [`2026-12-18-inbound-semantic-fidelity-remediation.md`](./2026-12-18-inbound-semantic-fidelity-remediation.md) and rewritten [`2026-12-18-kit-coverage-matrix.md`](./2026-12-18-kit-coverage-matrix.md) (Present/Residual). |
+
+Structural architecture checks V1–V4, V6–V12 remain accepted; completeness gate is the semantic matrix, not this structural PASS alone.
