@@ -1,8 +1,8 @@
 # Kit → project coverage matrix (semantic)
 
-**UTC:** `2026-12-18T13:14:18Z`  
+**UTC:** `2026-12-18T13:30:28Z`  
 **Inbound:** `docs/inbound for requirements/DOGEstonia-Pay-Development-Kit-v1.0/`  
-**Remediation:** [`2026-12-18-inbound-semantic-fidelity-remediation.md`](./2026-12-18-inbound-semantic-fidelity-remediation.md)  
+**Remediation:** [`2026-12-18-inbound-semantic-fidelity-remediation.md`](./2026-12-18-inbound-semantic-fidelity-remediation.md) · agents [`2026-12-18-inbound-agents-contract-remediation.md`](./2026-12-18-inbound-agents-contract-remediation.md)  
 **Locks:** [context-lock](./2026-12-18-inbound-kit-process-context-lock.md) U3/U4
 
 ## Legend (semantic fidelity)
@@ -23,7 +23,8 @@
 
 | Kit path | Project target | Status | Notes |
 |----------|----------------|--------|-------|
-| README.md / AGENTS.md | `docs/PROVENANCE.md` + `docs/README.md` | Present | process framing |
+| README.md | `docs/README.md` + `docs/PROVENANCE.md` | Present | process framing |
+| AGENTS.md | `docs/IMPLEMENTATION-CONTRACT.md` | Present | VAL-R02-01; mandatory coding-agent pre-read; not pointer-only |
 | requirements/01-product.md | `docs/requirements/01-product.md` | Present | FIX-01 |
 | requirements/02-architecture.md | `docs/requirements/02-architecture.md` + thin `architecture/00-overview.md` | Present | FIX-02; overview remains thin by design |
 | requirements/03-chain-adapters.md | `docs/requirements/03-chain-adapters.md` | Present | FIX-03 |

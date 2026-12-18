@@ -1,9 +1,10 @@
 # QA matrix and acceptance — doge-pay (project SSOT)
 
-**Updated:** `2026-12-18T13:14:18Z`  
-**Traces inbound:** [`../../../docs/inbound for requirements/DOGEstonia-Pay-Development-Kit-v1.0/delivery/qa.md`](../../../docs/inbound%20for%20requirements/DOGEstonia-Pay-Development-Kit-v1.0/delivery/qa.md)
+**Updated:** `2026-12-18T13:30:28Z`  
+**Traces inbound:** [`../../../docs/inbound for requirements/DOGEstonia-Pay-Development-Kit-v1.0/delivery/qa.md`](../../../docs/inbound%20for%20requirements/DOGEstonia-Pay-Development-Kit-v1.0/delivery/qa.md)  
+**Agent contract:** [`../IMPLEMENTATION-CONTRACT.md`](../IMPLEMENTATION-CONTRACT.md)
 
-Test in isolated WP database, test wallets with no substantial funds, local fixtures and supported testnet; no live payment required for baseline automated QA. Record environment, WP/Woo/PHP versions, route, fixture ID, actual/expected, evidence, PASS/FAIL/BLOCKED. **No results below are preclaimed.** Plugin Absent → all Q* = not run.
+Test in an isolated / disposable WordPress site, local fixtures and supported testnet. Use test wallets with **no substantial funds**. **No real payments in test** (kit AGENTS / implementation contract). Baseline automated QA does not require live mainnet payment and must not use real funds. Record environment, WP/Woo/PHP versions, route, fixture ID, actual/expected, evidence, PASS/FAIL/BLOCKED. **No results below are preclaimed.** Plugin Absent → all Q* = not run.
 
 | ID | Requirement / task | Scenario and expected result |
 |----|--------------------|------------------------------|

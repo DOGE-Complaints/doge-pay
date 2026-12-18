@@ -8,6 +8,7 @@
 
 | Слой | Источник |
 |------|----------|
+| **Implementation agent contract** | [`../IMPLEMENTATION-CONTRACT.md`](../IMPLEMENTATION-CONTRACT.md) — **обязателен** до PAY / PHP / P3 |
 | Builder Queue statuses | [`bullrun-launch-index.md`](bullrun-launch-index.md) |
 | Очередь исполнения | immutable `doge-pay-active-packages/pkg-*.yaml` |
 | Backlog | [`backlog-stories/INDEX.md`](backlog-stories/INDEX.md) |
@@ -29,13 +30,14 @@
 
 Focus `doge-pay/` only. Nested `.git` ≠ root DOGEstonia. Do not invent plugin PHP / product stories without OP authorship.
 
-## Перед batch-run (обязательно)
+## Перед batch-run / перед PHP (обязательно)
 
+0. Прочитать [`../IMPLEMENTATION-CONTRACT.md`](../IMPLEMENTATION-CONTRACT.md) (kit AGENTS canon: no real payments in test, one slice, stop on license/tokenomics/custody, report UX deviations, symbol map before reuse).
 1. [`bullrun-launch-index.md`](bullrun-launch-index.md) §«Актуальная точка».
 2. [`doge-pay-active-package.current.yaml`](doge-pay-active-package.current.yaml) → `package_file`.
 3. `python3 docs/methodology/Zeya888-builder-queue/cli/builder_resolve_queue.py --project doge-pay --verify`
 4. Epic/story without materialized task queue → **P1.1** / **P1.3**, not P3 Execute.
-5. One `input_mode` per session (contract §4).
+5. One `input_mode` per session (operator contract §4).
 
 ## Gate: Story AC
 

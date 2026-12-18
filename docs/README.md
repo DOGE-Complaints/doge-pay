@@ -1,20 +1,22 @@
 # doge-pay — documentation
 
 **Profile:** `doge-pay` · WordPress plugin (PHP) · remote https://github.com/DOGE-Complaints/doge-pay.git  
-**Updated:** `2026-12-18T13:14:18Z`
+**Updated:** `2026-12-18T13:30:28Z`
 
 ## Start here
 
-1. [PROVENANCE.md](./PROVENANCE.md) — inbound Development Kit (read-only anti-drift)
-2. [requirements/INDEX.md](./requirements/INDEX.md) — canonical REQs (full semantic bodies)
-3. [delivery/roadmap.md](./delivery/roadmap.md) — PAY-01…13 execution order (project SSOT)
-4. [tasks/bullrun-launch-index.md](./tasks/bullrun-launch-index.md) — Builder Queue
-5. [tasks/doge-pay-mvp-dashboard.md](./tasks/doge-pay-mvp-dashboard.md) — scope dashboard
+1. [IMPLEMENTATION-CONTRACT.md](./IMPLEMENTATION-CONTRACT.md) — **mandatory** coding-agent / PAY pre-read (kit AGENTS canon)
+2. [PROVENANCE.md](./PROVENANCE.md) — inbound Development Kit (read-only anti-drift)
+3. [requirements/INDEX.md](./requirements/INDEX.md) — canonical REQs (full semantic bodies)
+4. [delivery/roadmap.md](./delivery/roadmap.md) — PAY-01…13 execution order (project SSOT)
+5. [tasks/bullrun-launch-index.md](./tasks/bullrun-launch-index.md) — Builder Queue
+6. [tasks/doge-pay-mvp-dashboard.md](./tasks/doge-pay-mvp-dashboard.md) — scope dashboard
 
 ## Tree
 
 | Path | Role |
 |------|------|
+| `IMPLEMENTATION-CONTRACT.md` | Agent boundaries + workflow (SSOT from kit AGENTS.md) |
 | `requirements/` | Canonical product REQs (01–05) — material AC in-repo |
 | `architecture/` | Thin target overview (points at REQ-02) |
 | `delivery/` | Roadmap / QA / release (project SSOT; full Q01–Q25) |

@@ -1,7 +1,16 @@
 # Provenance — DOGEstonia Pay Development Kit
 
-**UTC:** `2026-12-18T11:58:18Z`  
+**UTC:** `2026-12-18T13:30:28Z`  
 **Policy (U2):** project docs = canonical working SSOT; inbound kit = immutable handoff / anti-drift. Binaries stay in inbound (no copy into `doge-pay/`).
+
+## Implementation agent contract (working SSOT)
+
+| Field | Value |
+|-------|-------|
+| Canon | [`IMPLEMENTATION-CONTRACT.md`](./IMPLEMENTATION-CONTRACT.md) — mandatory before PAY / PHP |
+| Kit source (provenance only) | [AGENTS.md](../../docs/inbound%20for%20requirements/DOGEstonia-Pay-Development-Kit-v1.0/AGENTS.md) |
+
+Coding agents must follow the **canon** path, not rely on inbound-only AGENTS text.
 
 ## Inbound package
 
@@ -9,9 +18,9 @@
 |-------|-------|
 | Path | [`docs/inbound for requirements/DOGEstonia-Pay-Development-Kit-v1.0/`](../../docs/inbound%20for%20requirements/DOGEstonia-Pay-Development-Kit-v1.0/) |
 | Kit README | [README.md](../../docs/inbound%20for%20requirements/DOGEstonia-Pay-Development-Kit-v1.0/README.md) |
-| Agent boundaries | [AGENTS.md](../../docs/inbound%20for%20requirements/DOGEstonia-Pay-Development-Kit-v1.0/AGENTS.md) |
+| Agent boundaries (inbound original) | [AGENTS.md](../../docs/inbound%20for%20requirements/DOGEstonia-Pay-Development-Kit-v1.0/AGENTS.md) |
 | Checksums file | [SHA256SUMS.txt](../../docs/inbound%20for%20requirements/DOGEstonia-Pay-Development-Kit-v1.0/SHA256SUMS.txt) |
-| Upstream ZIP provenance | [reference/provenance.md](../../docs/inbound%20for%20requirements/DOGEstonia-Pay-Development-Kit-v1.0/reference/provenance.md) |
+| Upstream ZIP provenance | [reference/provenance.md](./reference/provenance.md) (canon) · inbound pointer for ZIP |
 
 ## Rules
 
